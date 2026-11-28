@@ -43,7 +43,7 @@ Comece por `01-Empresa` e siga as pastas 02 a 05. Em cada uma, abra a planilha o
 - [Plano IPv4](04-Redes/plano-ipv4.xlsx) e [conferência de rede](04-Redes/testes-e-validacao.md)
 
 ## Links técnicos
-- **Repositório:** https://github.com/Vocesabeler/MedTech_Projeto_Infraestrutura
+- **Repositório:** https://github.com/Vocesabeler/MedTech_Projeto.git
 - **Repositório:** https://www.tinkercad.com/things/19f4pIK2Sxm-tinkercardmedtech?sharecode=bNqwxwhuvV-GDnKtLYFZaOM4QUS4B8hguuEuBWK5JuQ
 - **Repositório:**
 
