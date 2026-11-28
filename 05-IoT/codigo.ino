@@ -11,7 +11,7 @@ const int LED_VERMELHO = 10;
 const float LIM_ATENCAO = 28.0;
 const float LIM_CRITICO = 32.0;
 
-// Le o sensor 10 vezes e devolve a media em graus Celsius (reduz ruido)
+// Le o sensor 10 vezes e devolve a media em graus Celsius
 float lerTemperatura() {
   long soma = 0;
   for (int i = 0; i < 10; i++) {
@@ -22,7 +22,7 @@ float lerTemperatura() {
   return (tensao - 0.5) * 100.0;                 // TMP36: 0,5 V em 0 C e 10 mV por grau
 }
 
-// Acende somente o LED da faixa (os outros ficam apagados)
+// Acende somente o LED da faixa
 void mostrarEstado(int verde, int amarelo, int vermelho) {
   digitalWrite(LED_VERDE, verde);
   digitalWrite(LED_AMARELO, amarelo);
