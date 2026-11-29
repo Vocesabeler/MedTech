@@ -44,8 +44,10 @@ Comece por `01-Empresa` e siga as pastas 02 a 05. Em cada uma, abra a planilha o
 
 ## Links técnicos
 - **Repositório:** https://github.com/Vocesabeler/MedTech.git
+
 - **Repositório:** https://www.tinkercad.com/things/19f4pIK2Sxm-tinkercardmedtech?sharecode=bNqwxwhuvV-GDnKtLYFZaOM4QUS4B8hguuEuBWK5JuQ
-- **Repositório:**
+
+- **Repositório:**https://youtu.be/Wx_YlGKYsVc
 
 Ferramentas: Excel, Draw.io, Tinkercad, GitHub. Última atualização: 27/11/2026.
 Privacidade: este repositório não contém nomes, RAs, e-mails, Word identificado ou o PDF entregue.
